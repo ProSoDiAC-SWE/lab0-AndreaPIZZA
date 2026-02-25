@@ -7,7 +7,8 @@
 Laurea Triennale in Ingegneria Informatica Elettronica – Programmazione ad Oggetti
 
 ## Chi sono
-Breve descrizione di te (2-3 righe)
+Ciao sono Andrea Ferdinando Longoni, uno studente della triennale di Ingegneria Informatica Elettronica, sono un appossionato di informatica, in particolare di Software Security
+e ho interessi anche per design, video editing e video games.
 
 ## Interessi in Informatica
 - CyberSecurity
